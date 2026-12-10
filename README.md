@@ -28,7 +28,7 @@
     <tr><td><strong>NOVAHE</strong> — Ingénieur Infrastructure</td><td align="right">2021–Aujourd’hui</td></tr>
     <tr><td><strong>PROMOSOFT</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2020–2021</td></tr>
     <tr><td><strong>QUADRIA</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2018–2020</td></tr>
-    <tr><td><strong>UGECAM</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2016–2018</td></tr>
+    <tr><td nowrap="nowrap"><strong>UGECAM</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2016–2018</td></tr>
     <tr><td><strong>MEDIA MEETING</strong> — Chargé de déploiement</td><td align="right">2016</td></tr>
     <tr><td><strong>APOGEA</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2015</td></tr>
   </tbody>
@@ -141,7 +141,7 @@
   </thead>
   <tbody>
     <tr><td align="center"><img src="https://www.unilim.fr/wp-content/uploads/sites/8/2015/09/logo-ul@2x.png" height="28" alt="Logo de l’Université de Limoges"></td><td nowrap="nowrap">Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
-    <tr><td align="center"><img src="https://www.univ-larochelle.fr/wp-content/uploads/png/logo-universite-de-la-rochelle-2X.png" height="28" alt="Logo de La Rochelle Université"></td><td nowrap="nowrap">DUT Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
+    <tr><td align="center"><img src="https://www.univ-larochelle.fr/wp-content/uploads/png/logo-universite-de-la-rochelle-2X.png" height="28" alt="Logo de La Rochelle Université"></td><td nowrap="nowrap">DUT — Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
   </tbody>
 </table>
 
