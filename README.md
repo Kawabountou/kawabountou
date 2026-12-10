@@ -127,7 +127,7 @@
 
 <h3 align="center"><img src="https://www.stormshield.com/wp-content/uploads/favicon-150x150.png" width="24" height="24" alt="Logo Stormshield"> Stormshield</h3>
 
-<p align="center">Stormshield Network Administrator <strong>2018, 2021 et 2025</strong> (certification 2025 valide jusqu’au <strong>12/05/2028</strong>)</p>
+<p align="center">Stormshield Network Administrator <strong>2018, 2021 et 2025</strong> (valide jusqu’au <strong>12/05/2028</strong>)</p>
 
 ## 🎓 Diplômes
 
