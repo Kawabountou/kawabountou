@@ -1,8 +1,8 @@
 # Bonjour, je suis Romain Meerschman 👋
 
-**Ingénieur systèmes & réseaux senior** basé à Orléans, avec plus de 10 ans d'expérience dans les infrastructures critiques.
+<p align="justify"><strong>Ingénieur systèmes &amp; réseaux senior</strong> basé à Orléans, avec plus de 10 ans d'expérience dans les infrastructures critiques.</p>
 
-J'interviens sur les environnements Linux et Windows, la virtualisation, les réseaux, la sauvegarde, la supervision et l'automatisation. Je suis aussi formateur à Ecole-IT, où je conçois des travaux pratiques complexes et accompagne les étudiants vers la maîtrise des environnements serveurs.
+<p align="justify">J'interviens sur les environnements Linux et Windows, la virtualisation, les réseaux, la sauvegarde, la supervision et l'automatisation. Je suis aussi formateur à Ecole-IT, où je conçois des travaux pratiques complexes et accompagne les étudiants vers la maîtrise des environnements serveurs.</p>
 
 ## 🎯 Domaines d'expertise
 
@@ -36,7 +36,7 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 
 ## 👨‍🏫 Formation & pédagogie
 
-Formateur IT à **Ecole-IT**, j'enseigne l'administration système Linux (Debian) et Windows Server, ainsi que les bases de la virtualisation avec VMware Workstation. Je conçois des travaux pratiques complexes et scénarisés, rédige des documentations techniques et accompagne les étudiants, du Bachelor au Mastère, jusqu'à l'évaluation de leurs compétences.
+<p align="justify">Formateur IT à <strong>Ecole-IT</strong>, j'enseigne l'administration système Linux (Debian) et Windows Server, ainsi que les bases de la virtualisation avec VMware Workstation. Je conçois des travaux pratiques complexes et scénarisés, rédige des documentations techniques et accompagne les étudiants, du Bachelor au Mastère, jusqu'à l'évaluation de leurs compétences.</p>
 
 - **Linux** : administration, permissions, scripts Shell et sécurisation des services réseau
 - **Windows Server** : Active Directory, GPO, DNS, DHCP et services de fichiers
