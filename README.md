@@ -17,15 +17,16 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 
 ## 🛠️ Technologies
 
-![Linux](https://img.shields.io/badge/Linux-Debian%20%7C%20Ubuntu-FCC624?logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-2012--2025-0078D4?logo=windows&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-ESXi%20%7C%20vCenter-607078)
-![Microsoft Azure](https://img.shields.io/badge/Azure-AZ--900-0078D4?logo=microsoftazure&logoColor=white)
-![Stormshield](https://img.shields.io/badge/Stormshield-Network_Administrator-005FA3)
-![Zabbix](https://img.shields.io/badge/Zabbix-Monitoring-D40000)
-![Grafana](https://img.shields.io/badge/Grafana-Observability-F46800?logo=grafana&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-MySQL%20%7C%20PostgreSQL%20%7C%20MSSQL-336791)
+| Domaine | Technologies et outils |
+| --- | --- |
+| **Bureautique** | Microsoft Office 16/19, support à distance (TeamViewer/VNC) |
+| **Messagerie** | Microsoft Exchange 2013/2016, M 365, Gmail for business, MDaemon |
+| **Programmation & SGBD** | Scripting SHELL, requêtes SQL, MySQL Server, Microsoft SQL Server, PostgreSQL |
+| **Réseau** | Wi-Fi Hot-Spot, Stormshield (NAT, VPN, filtres), Fortigate |
+| **Téléphonie** | Asterisk, XiVO, AASTRA |
+| **Virtualisation** | VMware, KVM, Hyper-V |
+| **Supervision** | Centreon, création de tickets, Zabbix |
+| **Système** | Windows Server 2012-2025, Windows 7-11, Linux (Ubuntu, Debian) |
 
 ## 🎓 Certifications
 
@@ -33,6 +34,9 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 - Stormshield Network Administrator
 - Microsoft Certified Solutions Associate: Windows Server 2016
 - Microsoft Certified Solutions Associate: Windows Server 2012
+
+## 🎓 Diplômes
+
 - Licence professionnelle — Administration des Réseaux et des Bases de Données
 - DUT Réseaux & Télécommunications
 
