@@ -118,23 +118,23 @@
 
 ## 🎓 Certifications
 
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Stormshield Network Administrator
-- Microsoft Certified Solutions Associate: Windows Server 2016
-- Microsoft Certified Solutions Associate: Windows Server 2012
+<p align="center">Microsoft Certified: Azure Administrator Associate (AZ-104)</p>
+<p align="center">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
+<p align="center">Stormshield Network Administrator</p>
+<p align="center">Microsoft Certified Solutions Associate: Windows Server 2016</p>
+<p align="center">Microsoft Certified Solutions Associate: Windows Server 2012</p>
 
 ## 🎓 Diplômes
 
-<table width="100%">
+<table align="center" width="100%">
   <thead>
     <tr>
-      <th align="left" width="80%">Diplôme</th>
-      <th align="right" width="20%">Année</th>
+      <th align="left" width="90%">Diplôme</th>
+      <th align="right" width="10%">Année</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
+    <tr><td nowrap="nowrap">Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
     <tr><td>DUT Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
   </tbody>
 </table>
