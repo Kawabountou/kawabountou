@@ -118,11 +118,16 @@
 
 ## 🎓 Certifications
 
+<h3 align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" width="24" height="24" alt="Logo Microsoft"> Microsoft</h3>
+
 <p align="center">Microsoft Certified: Azure Administrator Associate (AZ-104)</p>
 <p align="center">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
-<p align="center">Stormshield Network Administrator</p>
 <p align="center">Microsoft Certified Solutions Associate: Windows Server 2016</p>
 <p align="center">Microsoft Certified Solutions Associate: Windows Server 2012</p>
+
+<h3 align="center"><img src="https://www.stormshield.com/wp-content/uploads/favicon-150x150.png" width="24" height="24" alt="Logo Stormshield"> Stormshield</h3>
+
+<p align="center">Stormshield Network Administrator</p>
 
 ## 🎓 Diplômes
 
