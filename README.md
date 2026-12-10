@@ -20,8 +20,8 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 <table align="center" width="100%">
   <thead>
     <tr>
-      <th align="left" width="80%">Poste</th>
-      <th align="right" width="20%">Période</th>
+      <th align="left" width="70%">Poste</th>
+      <th align="right" width="30%">Période</th>
     </tr>
   </thead>
   <tbody>
