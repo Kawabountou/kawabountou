@@ -118,8 +118,8 @@
 
 ## 🎓 Certifications
 
-- Microsoft Certified: Azure Fundamentals (AZ-900)
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
 - Stormshield Network Administrator
 - Microsoft Certified Solutions Associate: Windows Server 2016
 - Microsoft Certified Solutions Associate: Windows Server 2012
