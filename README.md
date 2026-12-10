@@ -15,6 +15,25 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 - Bash, SQL, scripts d'administration et documentation technique
 - Enseignement technique et conception de TP
 
+## 💼 Expérience
+
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="80%">Poste</th>
+      <th align="right" width="20%">Période</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>NOVAHE</strong> — Ingénieur Infrastructure</td><td align="right">2021–Aujourd’hui</td></tr>
+    <tr><td><strong>PROMOSOFT</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2020–2021</td></tr>
+    <tr><td><strong>QUADRIA</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2018–2020</td></tr>
+    <tr><td><strong>UGECAM</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2016–2018</td></tr>
+    <tr><td><strong>MEDIA MEETING</strong> — Chargé de déploiement</td><td align="right">2016</td></tr>
+    <tr><td><strong>APOGEA</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2015</td></tr>
+  </tbody>
+</table>
+
 ## 👨‍🏫 Formation & pédagogie
 
 Formateur IT à **Ecole-IT**, j'enseigne l'administration système Linux (Debian) et Windows Server, ainsi que les bases de la virtualisation avec VMware Workstation. Je conçois des travaux pratiques complexes et scénarisés, rédige des documentations techniques et accompagne les étudiants, du Bachelor au Mastère, jusqu'à l'évaluation de leurs compétences.
@@ -109,25 +128,6 @@ Formateur IT à **Ecole-IT**, j'enseigne l'administration système Linux (Debian
 
 - Licence professionnelle — Administration des Réseaux et des Bases de Données (2013)
 - DUT Réseaux & Télécommunications (2012)
-
-## 💼 Expérience
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="80%">Poste</th>
-      <th align="right" width="20%">Période</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>NOVAHE</strong> — Ingénieur Infrastructure</td><td align="right">2021–Aujourd’hui</td></tr>
-    <tr><td><strong>PROMOSOFT</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2020–2021</td></tr>
-    <tr><td><strong>QUADRIA</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2018–2020</td></tr>
-    <tr><td><strong>UGECAM</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2016–2018</td></tr>
-    <tr><td><strong>MEDIA MEETING</strong> — Chargé de déploiement</td><td align="right">2016</td></tr>
-    <tr><td><strong>APOGEA</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2015</td></tr>
-  </tbody>
-</table>
 
 ## 🌐 Me retrouver
 
