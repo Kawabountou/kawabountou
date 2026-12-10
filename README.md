@@ -126,8 +126,18 @@
 
 ## 🎓 Diplômes
 
-- Licence professionnelle — Administration des Réseaux et des Bases de Données (2013)
-- DUT Réseaux & Télécommunications (2012)
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="80%">Diplôme</th>
+      <th align="right" width="20%">Année</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
+    <tr><td>DUT Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
+  </tbody>
+</table>
 
 ## 🌐 Me retrouver
 
