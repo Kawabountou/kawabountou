@@ -15,11 +15,87 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 - Bash, SQL, scripts d'administration et documentation technique
 - Enseignement technique et conception de TP
 
+## 👨‍🏫 Formation & pédagogie
+
+Formateur IT à **Ecole-IT**, j'enseigne l'administration système Linux (Debian) et Windows Server, ainsi que les bases de la virtualisation avec VMware Workstation. Je conçois des travaux pratiques complexes et scénarisés, rédige des documentations techniques et accompagne les étudiants, du Bachelor au Mastère, jusqu'à l'évaluation de leurs compétences.
+
+- **Linux** : administration, permissions, scripts Shell et sécurisation des services réseau
+- **Windows Server** : Active Directory, GPO, DNS, DHCP et services de fichiers
+- **Virtualisation** : concepts et maquettage d'architectures avec VMware Workstation
+
 ## 🛠️ Technologies
 
-| 🖥️ Systèmes & virtualisation | 🌐 Réseau & communication | 🧰 Outils & données |
-| :---: | :---: | :---: |
-| **Systèmes**<br>![Windows Server 2012-2025](https://img.shields.io/badge/Windows_Server-2012--2025-0078D4?style=flat-square) ![Windows 7-11](https://img.shields.io/badge/Windows-7--11-00A4EF?style=flat-square) ![Ubuntu](https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square) ![Debian](https://img.shields.io/badge/Linux-Debian-A81D33?style=flat-square)<br><br>**Virtualisation**<br>![VMware](https://img.shields.io/badge/VMware-Virtualization-607078?style=flat-square) ![KVM](https://img.shields.io/badge/KVM-Virtualization-E34F26?style=flat-square) ![Hyper-V](https://img.shields.io/badge/Hyper--V-Virtualization-0078D4?style=flat-square)<br><br>**Bureautique & assistance**<br>![Microsoft Office 16/19](https://img.shields.io/badge/Microsoft_Office-16%2F19-D83B01?style=flat-square) ![TeamViewer / VNC](https://img.shields.io/badge/Support-TeamViewer%20%2F%20VNC-1682D4?style=flat-square) | **Réseau & sécurité**<br>![Wi-Fi Hot-Spot](https://img.shields.io/badge/Wi--Fi-Hot--Spot-00A4EF?style=flat-square) ![Stormshield NAT VPN Filtres](https://img.shields.io/badge/Stormshield-NAT%20%7C%20VPN%20%7C%20Filtres-005FA3?style=flat-square) ![Fortigate](https://img.shields.io/badge/Fortigate-Firewall-E4002B?style=flat-square)<br><br>**Téléphonie**<br>![Asterisk](https://img.shields.io/badge/Asterisk-Telephony-00979D?style=flat-square) ![XiVO](https://img.shields.io/badge/XiVO-Telephony-00A4E4?style=flat-square) ![AASTRA](https://img.shields.io/badge/AASTRA-Telephony-0077B5?style=flat-square)<br><br>**Messagerie**<br>![Microsoft Exchange 2013/2016](https://img.shields.io/badge/Exchange-2013%20%2F%202016-0078D4?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft-365-7B83EB?style=flat-square) ![Gmail for business](https://img.shields.io/badge/Gmail-for%20business-EA4335?style=flat-square) ![MDaemon](https://img.shields.io/badge/MDaemon-Messaging-1565C0?style=flat-square) | **Programmation & bases de données**<br>![Shell scripting](https://img.shields.io/badge/Scripting-SHELL-4EAA25?style=flat-square) ![SQL queries](https://img.shields.io/badge/Requ%C3%AAtes-SQL-4479A1?style=flat-square) ![MySQL Server](https://img.shields.io/badge/MySQL-Server-00758F?style=flat-square) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL-Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square)<br><br>**Supervision & support**<br>![Centreon](https://img.shields.io/badge/Centreon-Monitoring-00AEEF?style=flat-square) ![Ticket creation](https://img.shields.io/badge/Cr%C3%A9ation-Tickets-6F42C1?style=flat-square) ![Zabbix](https://img.shields.io/badge/Zabbix-Monitoring-D40000?style=flat-square) |
+<table width="100%">
+  <tbody>
+    <tr>
+      <th align="left" scope="row" width="28%">Systèmes</th>
+      <td>
+        <img src="https://img.shields.io/badge/Windows_Server-2012--2025-0078D4?style=flat-square" alt="Windows Server 2012-2025">
+        <img src="https://img.shields.io/badge/Windows-7--11-00A4EF?style=flat-square" alt="Windows 7-11">
+        <img src="https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square" alt="Ubuntu">
+        <img src="https://img.shields.io/badge/Linux-Debian-A81D33?style=flat-square" alt="Debian">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Virtualisation</th>
+      <td>
+        <img src="https://img.shields.io/badge/VMware-Virtualization-607078?style=flat-square" alt="VMware">
+        <img src="https://img.shields.io/badge/KVM-Virtualization-E34F26?style=flat-square" alt="KVM">
+        <img src="https://img.shields.io/badge/Hyper--V-Virtualization-0078D4?style=flat-square" alt="Hyper-V">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Bureautique &amp; assistance</th>
+      <td>
+        <img src="https://img.shields.io/badge/Microsoft_Office-16%2F19-D83B01?style=flat-square" alt="Microsoft Office 16/19">
+        <img src="https://img.shields.io/badge/Support-TeamViewer%20%2F%20VNC-1682D4?style=flat-square" alt="TeamViewer / VNC">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Réseau &amp; sécurité</th>
+      <td>
+        <img src="https://img.shields.io/badge/Wi--Fi-Hot--Spot-00A4EF?style=flat-square" alt="Wi-Fi Hot-Spot">
+        <img src="https://img.shields.io/badge/Stormshield-NAT%20%7C%20VPN%20%7C%20Filtres-005FA3?style=flat-square" alt="Stormshield NAT VPN Filtres">
+        <img src="https://img.shields.io/badge/Fortigate-Firewall-E4002B?style=flat-square" alt="Fortigate">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Téléphonie</th>
+      <td>
+        <img src="https://img.shields.io/badge/Asterisk-Telephony-00979D?style=flat-square" alt="Asterisk">
+        <img src="https://img.shields.io/badge/XiVO-Telephony-00A4E4?style=flat-square" alt="XiVO">
+        <img src="https://img.shields.io/badge/AASTRA-Telephony-0077B5?style=flat-square" alt="AASTRA">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Messagerie</th>
+      <td>
+        <img src="https://img.shields.io/badge/Exchange-2013%20%2F%202016-0078D4?style=flat-square" alt="Microsoft Exchange 2013/2016">
+        <img src="https://img.shields.io/badge/Microsoft-365-7B83EB?style=flat-square" alt="Microsoft 365">
+        <img src="https://img.shields.io/badge/Gmail-for%20business-EA4335?style=flat-square" alt="Gmail for business">
+        <img src="https://img.shields.io/badge/MDaemon-Messaging-1565C0?style=flat-square" alt="MDaemon">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Programmation &amp; bases de données</th>
+      <td>
+        <img src="https://img.shields.io/badge/Scripting-SHELL-4EAA25?style=flat-square" alt="Shell scripting">
+        <img src="https://img.shields.io/badge/Requ%C3%AAtes-SQL-4479A1?style=flat-square" alt="SQL queries">
+        <img src="https://img.shields.io/badge/MySQL-Server-00758F?style=flat-square" alt="MySQL Server">
+        <img src="https://img.shields.io/badge/Microsoft_SQL-Server-CC2927?style=flat-square" alt="Microsoft SQL Server">
+        <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square" alt="PostgreSQL">
+      </td>
+    </tr>
+    <tr>
+      <th align="left" scope="row">Supervision &amp; support</th>
+      <td>
+        <img src="https://img.shields.io/badge/Centreon-Monitoring-00AEEF?style=flat-square" alt="Centreon">
+        <img src="https://img.shields.io/badge/Cr%C3%A9ation-Tickets-6F42C1?style=flat-square" alt="Création de tickets">
+        <img src="https://img.shields.io/badge/Zabbix-Monitoring-D40000?style=flat-square" alt="Zabbix">
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🎓 Certifications
 
@@ -31,25 +107,54 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 
 ## 🎓 Diplômes
 
-- Licence professionnelle — Administration des Réseaux et des Bases de Données
-- DUT Réseaux & Télécommunications
+- Licence professionnelle — Administration des Réseaux et des Bases de Données (2013)
+- DUT Réseaux & Télécommunications (2012)
 
 ## 💼 Expérience
 
-| Poste | Période |
-| --- | ---: |
-| **NOVAHE** — Ingénieur Infrastructure | 2021–Aujourd’hui |
-| **PROMOSOFT** — Ingénieur Systèmes & Réseaux | 2020–2021 |
-| **QUADRIA** — Ingénieur Systèmes & Réseaux | 2018–2020 |
-| **UGECAM** — Administrateur Systèmes & Réseaux | 2016–2018 |
-| **MEDIA MEETING** — Chargé de déploiement | 2016 |
-| **APOGEA** — Administrateur Systèmes & Réseaux | 2015 |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="80%">Poste</th>
+      <th align="right" width="20%">Période</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>NOVAHE</strong> — Ingénieur Infrastructure</td><td align="right">2021–Aujourd’hui</td></tr>
+    <tr><td><strong>PROMOSOFT</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2020–2021</td></tr>
+    <tr><td><strong>QUADRIA</strong> — Ingénieur Systèmes &amp; Réseaux</td><td align="right">2018–2020</td></tr>
+    <tr><td><strong>UGECAM</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2016–2018</td></tr>
+    <tr><td><strong>MEDIA MEETING</strong> — Chargé de déploiement</td><td align="right">2016</td></tr>
+    <tr><td><strong>APOGEA</strong> — Administrateur Systèmes &amp; Réseaux</td><td align="right">2015</td></tr>
+  </tbody>
+</table>
 
 ## 🌐 Me retrouver
 
-| 🌐 Portfolio & réseau | 🏅 Certifications | ✉️ Contact |
-| :---: | :---: | :---: |
-| [![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.meerschman.net)<br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/romain-meerschman-b6a2a16b/) | [![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-Transcript-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/fr-fr/users/romainmeerschman-3513/transcript/7o6wefqejg08wyj)<br>[![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/romain-meerschman) | [![Email](https://img.shields.io/badge/Email-Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romain.meerschman@gmail.com) |
+<table align="center" width="80%">
+  <thead>
+    <tr>
+      <th align="center">🌐 Portfolio & réseau</th>
+      <th align="center">🏅 Certifications</th>
+      <th align="center">✉️ Contact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://www.meerschman.net"><img src="https://img.shields.io/badge/Portfolio-Visiter-6C63FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visiter le portfolio"></a><br>
+        <a href="https://www.linkedin.com/in/romain-meerschman-b6a2a16b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+      </td>
+      <td align="center">
+        <a href="https://learn.microsoft.com/fr-fr/users/romainmeerschman-3513/transcript/7o6wefqejg08wyj"><img src="https://img.shields.io/badge/Microsoft_Learn-Transcript-0078D4?style=for-the-badge&amp;logo=microsoft&amp;logoColor=white" alt="Transcription Microsoft Learn"></a><br>
+        <a href="https://www.credly.com/users/romain-meerschman"><img src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&amp;logo=credly&amp;logoColor=white" alt="Certifications Credly"></a>
+      </td>
+      <td align="center">
+        <a href="mailto:romain.meerschman@gmail.com"><img src="https://img.shields.io/badge/Email-Me_contacter-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contacter par email"></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
