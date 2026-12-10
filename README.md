@@ -120,14 +120,14 @@
 
 <h3 align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" width="24" height="24" alt="Logo Microsoft"> Microsoft</h3>
 
-<p align="center">Microsoft Certified: Azure Administrator Associate (AZ-104)</p>
-<p align="center">Microsoft Certified: Azure Fundamentals (AZ-900)</p>
-<p align="center">Microsoft Certified Solutions Associate: Windows Server 2016 (MS70-743, obtenue en 2020)</p>
-<p align="center">Microsoft Certified Solutions Associate: Windows Server 2012 (MS22410, MS22411 et MS22412, obtenue en 2014)</p>
+<p align="center">Microsoft Certified: Azure Administrator Associate (AZ-104) <strong>2026</strong></p>
+<p align="center">Microsoft Certified: Azure Fundamentals (AZ-900) <strong>2025</strong></p>
+<p align="center">Microsoft Certified Solutions Associate: Windows Server 2016 (MS70-743) <strong>2020</strong></p>
+<p align="center">Microsoft Certified Solutions Associate: Windows Server 2012 (MS22410, MS22411 et MS22412) <strong>2014</strong></p>
 
 <h3 align="center"><img src="https://www.stormshield.com/wp-content/uploads/favicon-150x150.png" width="24" height="24" alt="Logo Stormshield"> Stormshield</h3>
 
-<p align="center">Stormshield Network Administrator (obtenue en 2018, 2021 et 2025 ; validité : <a href="https://www.stormshield.com/fr/services/formation/">3 ans</a>)</p>
+<p align="center">Stormshield Network Administrator <strong>2018, 2021 et 2025</strong> (certification 2025 valide jusqu’au <strong>12/05/2028</strong>)</p>
 
 ## 🎓 Diplômes
 
