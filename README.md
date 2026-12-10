@@ -139,8 +139,8 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td nowrap="nowrap">Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
-    <tr><td>DUT Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
+    <tr><td nowrap="nowrap"><img src="https://www.unilim.fr/wp-content/uploads/sites/8/2015/09/logo-ul@2x.png" height="28" alt="Logo de l’Université de Limoges"> Licence professionnelle — Administration des Réseaux et des Bases de Données</td><td align="right">2013</td></tr>
+    <tr><td nowrap="nowrap"><img src="https://www.univ-larochelle.fr/wp-content/uploads/png/logo-universite-de-la-rochelle-2X.png" height="28" alt="Logo de La Rochelle Université"> DUT Réseaux &amp; Télécommunications</td><td align="right">2012</td></tr>
   </tbody>
 </table>
 
