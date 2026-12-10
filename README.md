@@ -17,56 +17,9 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 
 ## 🛠️ Technologies
 
-**Bureautique & assistance**
-
-![Microsoft Office 16/19](https://img.shields.io/badge/Microsoft_Office-16%2F19-D83B01?style=flat-square)
-![TeamViewer / VNC](https://img.shields.io/badge/Support-TeamViewer%20%2F%20VNC-1682D4?style=flat-square)
-
-**Messagerie**
-
-![Microsoft Exchange 2013/2016](https://img.shields.io/badge/Exchange-2013%20%2F%202016-0078D4?style=flat-square)
-![Microsoft 365](https://img.shields.io/badge/Microsoft-365-7B83EB?style=flat-square)
-![Gmail for business](https://img.shields.io/badge/Gmail-for%20business-EA4335?style=flat-square)
-![MDaemon](https://img.shields.io/badge/MDaemon-Messaging-1565C0?style=flat-square)
-
-**Programmation & bases de données**
-
-![Shell scripting](https://img.shields.io/badge/Scripting-SHELL-4EAA25?style=flat-square)
-![SQL queries](https://img.shields.io/badge/Requ%C3%AAtes-SQL-4479A1?style=flat-square)
-![MySQL Server](https://img.shields.io/badge/MySQL-Server-00758F?style=flat-square)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL-Server-CC2927?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square)
-
-**Réseau & sécurité**
-
-![Wi-Fi Hot-Spot](https://img.shields.io/badge/Wi--Fi-Hot--Spot-00A4EF?style=flat-square)
-![Stormshield NAT VPN Filtres](https://img.shields.io/badge/Stormshield-NAT%20%7C%20VPN%20%7C%20Filtres-005FA3?style=flat-square)
-![Fortigate](https://img.shields.io/badge/Fortigate-Firewall-E4002B?style=flat-square)
-
-**Téléphonie**
-
-![Asterisk](https://img.shields.io/badge/Asterisk-Telephony-00979D?style=flat-square)
-![XiVO](https://img.shields.io/badge/XiVO-Telephony-00A4E4?style=flat-square)
-![AASTRA](https://img.shields.io/badge/AASTRA-Telephony-0077B5?style=flat-square)
-
-**Virtualisation**
-
-![VMware](https://img.shields.io/badge/VMware-Virtualization-607078?style=flat-square)
-![KVM](https://img.shields.io/badge/KVM-Virtualization-E34F26?style=flat-square)
-![Hyper-V](https://img.shields.io/badge/Hyper--V-Virtualization-0078D4?style=flat-square)
-
-**Supervision & support**
-
-![Centreon](https://img.shields.io/badge/Centreon-Monitoring-00AEEF?style=flat-square)
-![Ticket creation](https://img.shields.io/badge/Cr%C3%A9ation-Tickets-6F42C1?style=flat-square)
-![Zabbix](https://img.shields.io/badge/Zabbix-Monitoring-D40000?style=flat-square)
-
-**Systèmes**
-
-![Windows Server 2012-2025](https://img.shields.io/badge/Windows_Server-2012--2025-0078D4?style=flat-square)
-![Windows 7-11](https://img.shields.io/badge/Windows-7--11-00A4EF?style=flat-square)
-![Ubuntu](https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square)
-![Debian](https://img.shields.io/badge/Linux-Debian-A81D33?style=flat-square)
+| 🖥️ Systèmes & virtualisation | 🌐 Réseau & communication | 🧰 Outils & données |
+| :---: | :---: | :---: |
+| **Systèmes**<br>![Windows Server 2012-2025](https://img.shields.io/badge/Windows_Server-2012--2025-0078D4?style=flat-square) ![Windows 7-11](https://img.shields.io/badge/Windows-7--11-00A4EF?style=flat-square) ![Ubuntu](https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square) ![Debian](https://img.shields.io/badge/Linux-Debian-A81D33?style=flat-square)<br><br>**Virtualisation**<br>![VMware](https://img.shields.io/badge/VMware-Virtualization-607078?style=flat-square) ![KVM](https://img.shields.io/badge/KVM-Virtualization-E34F26?style=flat-square) ![Hyper-V](https://img.shields.io/badge/Hyper--V-Virtualization-0078D4?style=flat-square)<br><br>**Bureautique & assistance**<br>![Microsoft Office 16/19](https://img.shields.io/badge/Microsoft_Office-16%2F19-D83B01?style=flat-square) ![TeamViewer / VNC](https://img.shields.io/badge/Support-TeamViewer%20%2F%20VNC-1682D4?style=flat-square) | **Réseau & sécurité**<br>![Wi-Fi Hot-Spot](https://img.shields.io/badge/Wi--Fi-Hot--Spot-00A4EF?style=flat-square) ![Stormshield NAT VPN Filtres](https://img.shields.io/badge/Stormshield-NAT%20%7C%20VPN%20%7C%20Filtres-005FA3?style=flat-square) ![Fortigate](https://img.shields.io/badge/Fortigate-Firewall-E4002B?style=flat-square)<br><br>**Téléphonie**<br>![Asterisk](https://img.shields.io/badge/Asterisk-Telephony-00979D?style=flat-square) ![XiVO](https://img.shields.io/badge/XiVO-Telephony-00A4E4?style=flat-square) ![AASTRA](https://img.shields.io/badge/AASTRA-Telephony-0077B5?style=flat-square)<br><br>**Messagerie**<br>![Microsoft Exchange 2013/2016](https://img.shields.io/badge/Exchange-2013%20%2F%202016-0078D4?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft-365-7B83EB?style=flat-square) ![Gmail for business](https://img.shields.io/badge/Gmail-for%20business-EA4335?style=flat-square) ![MDaemon](https://img.shields.io/badge/MDaemon-Messaging-1565C0?style=flat-square) | **Programmation & bases de données**<br>![Shell scripting](https://img.shields.io/badge/Scripting-SHELL-4EAA25?style=flat-square) ![SQL queries](https://img.shields.io/badge/Requ%C3%AAtes-SQL-4479A1?style=flat-square) ![MySQL Server](https://img.shields.io/badge/MySQL-Server-00758F?style=flat-square) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL-Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square)<br><br>**Supervision & support**<br>![Centreon](https://img.shields.io/badge/Centreon-Monitoring-00AEEF?style=flat-square) ![Ticket creation](https://img.shields.io/badge/Cr%C3%A9ation-Tickets-6F42C1?style=flat-square) ![Zabbix](https://img.shields.io/badge/Zabbix-Monitoring-D40000?style=flat-square) |
 
 ## 🎓 Certifications
 
@@ -83,12 +36,14 @@ J'interviens sur les environnements Linux et Windows, la virtualisation, les ré
 
 ## 💼 Expérience
 
-- **NOVAHE** — Ingénieur Infrastructure
-- **PROMOSOFT** — Ingénieur Systèmes & Réseaux
-- **QUADRIA** — Ingénieur Systèmes & Réseaux
-- **UGECAM** — Administrateur Systèmes & Réseaux
-- **MEDIA MEETING** — Chargé de déploiement
-- **APOGEA** — Administrateur Systèmes & Réseaux
+| Poste | Période |
+| --- | ---: |
+| **NOVAHE** — Ingénieur Infrastructure | 2021–Aujourd’hui |
+| **PROMOSOFT** — Ingénieur Systèmes & Réseaux | 2020–2021 |
+| **QUADRIA** — Ingénieur Systèmes & Réseaux | 2018–2020 |
+| **UGECAM** — Administrateur Systèmes & Réseaux | 2016–2018 |
+| **MEDIA MEETING** — Chargé de déploiement | 2016 |
+| **APOGEA** — Administrateur Systèmes & Réseaux | 2015 |
 
 ## 🌐 Me retrouver
 
