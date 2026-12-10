@@ -38,9 +38,9 @@
 
 <p align="justify">Formateur IT à <strong>Ecole-IT</strong>, j'enseigne l'administration système Linux (Debian) et Windows Server, ainsi que les bases de la virtualisation avec VMware Workstation. Je conçois des travaux pratiques complexes et scénarisés, rédige des documentations techniques et accompagne les étudiants, du Bachelor au Mastère, jusqu'à l'évaluation de leurs compétences.</p>
 
-- **Linux** : administration, permissions, scripts Shell et sécurisation des services réseau
-- **Windows Server** : Active Directory, GPO, DNS, DHCP et services de fichiers
-- **Virtualisation** : concepts et maquettage d'architectures avec VMware Workstation
+<p align="center"><strong>Linux</strong> : administration, permissions, scripts Shell et sécurisation des services réseau</p>
+<p align="center"><strong>Windows Server</strong> : Active Directory, GPO, DNS, DHCP et services de fichiers</p>
+<p align="center"><strong>Virtualisation</strong> : concepts et maquettage d'architectures avec VMware Workstation</p>
 
 ## 🛠️ Technologies
 
@@ -157,5 +157,3 @@
 </table>
 
 ---
-
-`Infrastructure fiable • Automatisation • Sécurisation • Transmission`
